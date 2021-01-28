@@ -1,4 +1,4 @@
-This page show all Crock Pot Dishes Effect and Recipes. Current version is **1.3.3**.
+This page shows all Crock Pot Dishes Effect and Recipes. The Current version is **1.3.3**.
 ## About
 We always attach GREAT importance to **Food Balance**, and any suggestions are welcomed.
 ## Notes
@@ -6,7 +6,7 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 * Ingredients can be **Raw** and **Cooked** (If any), except **Turkey Dinner** (Must be Raw Chicken).
 * Some recipes support **Tags**, which means you can use ingredients from other mods.
   * e.g. Salsa Fresca use tags `#forge:vegetables/tomato` and `forge:vegetables/onion`
-* Although **Syrup** is a Dish, it can be use as a ingredient.
+* Although **Syrup** is a Dish, it can be used as an ingredient.
 
 # Crock Pot (Tier 1)
 | Name           | Hun. | Sat. | Time(s) | Pri. | Effect                                  | Function                                     | Require                           | Limit                             |
