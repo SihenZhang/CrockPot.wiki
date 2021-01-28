@@ -1,4 +1,4 @@
-This page show all Crock Pot Dishes Recipes & Effect. Current version is **1.3.3**.
+This page show all Crock Pot Dishes Effect and Recipes. Current version is **1.3.3**.
 ## About
 We always attach GREAT importance to **Food Balance**, and any suggestions are welcomed.
 ## Notes
