@@ -6,7 +6,7 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 * Ingredients can be **Raw** and **Cooked** (If any), except **Turkey Dinner** (Must be Raw Chicken).
 * Some recipes support **Tags**, which means you can use ingredients from other mods.
   * e.g. Salsa Fresca use tags `#forge:vegetables/tomato` and `forge:vegetables/onion`
-* Although **Syrup** is a Dish, it can be used as an ingredient.
+* Although **Syrup** is a dish, it can be used as an ingredient.
 
 # Crock Pot (Tier 1)
 | Name           | Hun. | Sat. | Time(s) | Pri. | Effect                                  | Function                                     | Require                           | Limit                             |
