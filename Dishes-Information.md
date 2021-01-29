@@ -9,7 +9,7 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 * Although **Syrup** is a dish, it can be used as an ingredient.
 
 # Crock Pot (Tier 1)
-| Name           | Hun. | Sat. | Time(s) | Pri. | Effect                                  | Function                                     | Require                           | Limit                             |
+| Name           | Hun. | Sat. | Time | Pri. | Effect                                  | Function                                     | Require                           | Limit                             |
 | :--------------------- | :--: | :--: | :--: | :-------: | :-------------------------------------- | :--------------------------------------------- | :-------------------------------- | :-------------------------------- |
 | Bacon and Eggs        | 12   | 19.2 | 30   | 10        | Restore 4 Health                        | -                                              | *MEAT*×1.25 *EGG*×2.0              | *VEGGIE*                            |
 | Candy                  | 5    | 2    | 10   | 25        | Lose 0-2 Health, Hunger II (0:15)                 | Eat Fast(24), <u>Always Edible</u>                   | **Syrup×2 or Sugar×1** | **[Honeycomb<1]** |
