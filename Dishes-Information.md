@@ -37,7 +37,7 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 | Wet Goop               | 0    | 0    | 10   | -2        | Nausea (0:10)                             | Eat Very Slow(48), <u>Always Edible</u>                 | Results when nothing else works | - |
 | Spicy Chili            | 9    | 14.4 | 10   | 10        | Strength (1:30), Haste (1:30)                | -                                              | *MEAT*×1.5 *VEGGIE*×1.5                 | -                                 |
 | Salsa Fresca           | 7    | 11.2 | 10   | 20        | Haste (6:00)                             | Eat Fast(24)                                 | **Toma Root×1** **Onion×1**                     | *MEAT* *EGG* *INEDIBLE*                 |
-| Stuffed Pepper Poppers | 8    | 12.8 | 10   | 20        | Lose 1 Health, Strength II (1:00)                   | -                                              | **Pepper×1** *MEAT*×0.5                   | *INEDIBLE*  [*MEAT*<1.5]           |
+| Stuffed Pepper Poppers | 8    | 12.8 | 10   | 20        | Strength II (1:00)                   | -                                              | **Pepper×1** *MEAT*×0.5                   | *INEDIBLE*  [*MEAT*<1.5]           |
 | Syrup                  | 1    | 0.6  | 10   | 40        | -                                       | -                                              | **Sugar×4**               | -                                 |
 
 # Crock Pot Advanced (Tier 2)
