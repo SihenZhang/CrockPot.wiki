@@ -7,6 +7,7 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 * Some recipes support **Tags**, which means you can use ingredients from other mods.
   * e.g. Salsa Fresca use tags `#forge:vegetables/tomato` and `forge:vegetables/onion`
 * Although **Syrup** is a dish, it can be used as an ingredient.
+* _The Current mod version of this page is **1.4.0**._
 
 # Crock Pot (Tier 1)
 | Name           | Hun. | Sat. | Time | Pri. | Effect                                  | Function                                     | Require                           | Limit                             |
@@ -63,4 +64,3 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 | Surf 'n' Turf          | 8    | 19.2 | 10   | 30        | Restore 8 Health, Regeneration II (0:30)               | -                                              | *MEAT*×2.5 *FISH*×1.5                 | *FROZEN*                              |
 | Tropical Bouillabaisse | 7    | 8.4  | 30   | 35        | Dolphin's Grace ‌(5:00), Water Breathing (5:00)      | <u>Always Edible</u>                                   | **Tropical Fish×1**  *FISH*×1.0 *VEGGIE*×1.0 | -                                 |
 
-_The Current mod version of this page is **1.4.0**._
