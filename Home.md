@@ -4,5 +4,5 @@ For Player
 * _More in patchouli book..._
 
 For Modpacker (WIP)
-* _[Custom Crock Pot Recipe](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Recipe)_
-* _[Custom Crock Pot Food Values for Item](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Food-Values-for-Item)_
+* [Custom Crock Pot Recipe](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Recipe)
+* [Custom Crock Pot Food Values for Item](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Food-Values-for-Item)
