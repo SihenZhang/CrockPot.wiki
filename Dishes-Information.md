@@ -7,7 +7,8 @@ We always attach GREAT importance to **Food Balance**, and any suggestions are w
 * Some recipes support **Tags**, which means you can use ingredients from other mods.
   * e.g. Salsa Fresca use tags `#forge:vegetables/tomato` and `forge:vegetables/onion`
 * Although **Syrup** is a dish, it can be used as an ingredient.
-* _The Current mod version of this page is **1.4.0**._
+
+_The Current mod version of this page is **1.4.0**._
 
 # Crock Pot (Tier 1)
 | Name           | Hun. | Sat. | Time | Pri. | Effect                                  | Function                                     | Require                           | Limit                             |
