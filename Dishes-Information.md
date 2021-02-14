@@ -1,4 +1,4 @@
-This page shows all Crock Pot Dishes Effect & Recipes and will be added to the in-game guidebook later. _The Current version is **1.4.0**._
+This page shows all Crock Pot Dishes Effect & Recipes and will be added to the in-game guidebook later.
 ## About
 We always attach GREAT importance to **Food Balance**, and any suggestions are welcomed. 
 ## Notes
