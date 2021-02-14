@@ -1,1 +1,1 @@
-_The Current version is **1.4.0**._
+[Link to CurseForge](https://www.curseforge.com/minecraft/mc-mods/crock-pot)
