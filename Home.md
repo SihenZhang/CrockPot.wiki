@@ -6,3 +6,4 @@ For Player
 For Modpacker (WIP)
 * [Custom Crock Pot Recipe](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Recipe)
 * [Custom Crock Pot Food Values for Item](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Food-Values-for-Item)
+* If you want to modify the **effects of foods**, you can use ***[Food Effects](https://www.curseforge.com/minecraft/mc-mods/foodeffects)*** mod.
