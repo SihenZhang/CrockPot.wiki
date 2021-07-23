@@ -7,13 +7,15 @@ Crock Pot use **datapack** to define Crock Pot Food Values. So, if you want to c
 First, you need to create folder `crock_pot_food_values` in your datapack. And then you can create JSON files to define Crock Pot Food Values.
 The syntax format is as follows.
 
-> **`type`**: The type of the Crock Pot Food Values. It must be `item` or `tag`.
+> * **`type`**: The type of the Crock Pot Food Values. It must be `item` or `tag`.
 >
-> **`item`**: This field is required if the type is `item`. It should be the namespace id of the item.
+> * **`item`**: This field is required if the type is `item`. It should be the namespace id of the item.
 >
-> **`tag`**: This field is required if the type is `tag`. It should be the namespace id of the tag.
+> * **`tag`**: This field is required if the type is `tag`. It should be the namespace id of the tag.
 >
-> **`values`**: A JSON object used to describe the food value. The key should be `MEAT`, `MONSTER`, `FISH`, `EGG`, `FRUIT`, `VEGGIE`, `DAIRY`, `SWEETENER`, `FROZEN` and `INEDIBLE`. The value should be a float value, we recommend that the value should be a multiple of 0.25.
+> * **`values`**: A JSON object used to describe the food value.
+>   * The key should be `MEAT`, `MONSTER`, `FISH`, `EGG`, `FRUIT`, `VEGGIE`, `DAIRY`, `SWEETENER`, `FROZEN` and `INEDIBLE`.
+>   * The value should be a float value, we recommend that the value should be a multiple of 0.25.
 
 Here are two examples in Crock Pot mod.
 
