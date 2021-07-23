@@ -4,7 +4,7 @@ _The Current mod version of this page is **1.5.2**._
 ## About
 **We always attach GREAT importance to Food Balance, and any suggestions are welcomed.** 
 
-A food effect rebalance update will be released soon (v1.7.0 or later).
+A food effect rebalance update will be released in v1.7.0.
 ## Notes
 * There are **3 Tiers** of Crock Pot, and some recipes need a higher tier of Crock Pot.
 * Ingredients can be **Raw** and **Cooked** (If any), except **Turkey Dinner** (Must be Raw Chicken).
