@@ -6,11 +6,9 @@ Crock Pot use **datapack** to define Crock Pot Recipe. So, if you want to custom
 
 First, you need to create folder `crock_pot` in your datapack. And then you can create JSON files to define Crock Pot Recipes. The syntax format is as follows.
 
->* **`result`**: A JSON object used to describe the result item of the recipe.
->
->  * **`id`**: The namespace id of the item.
->
->  * **`Count`**: The count of the item.
+> * **`result`**: A JSON obejct used to describe the result item of the recipe.
+>   * **`id`**: The namespace id of the item.
+>   * **`Count`**: The count of the item.
 >
 >* **`requirements`**: A JSON array used to describe the requirements of the recipe. It contains JSON objects used to describe the specific requirement.
 >
