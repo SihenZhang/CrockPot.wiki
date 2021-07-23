@@ -2,7 +2,9 @@ This page shows all Crock Pot Dishes Effect & Recipes and will be added to the i
 
 _The Current mod version of this page is **1.5.2**._
 ## About
-We always attach GREAT importance to **Food Balance**, and any suggestions are welcomed. 
+**We always attach GREAT importance to Food Balance, and any suggestions are welcomed.** 
+
+A food effect rebalance update will be released soon (v1.7.0 or later).
 ## Notes
 * There are **3 Tiers** of Crock Pot, and some recipes need a higher tier of Crock Pot.
 * Ingredients can be **Raw** and **Cooked** (If any), except **Turkey Dinner** (Must be Raw Chicken).
