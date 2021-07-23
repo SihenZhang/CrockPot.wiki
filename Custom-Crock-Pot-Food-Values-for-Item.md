@@ -15,7 +15,7 @@ The syntax format is as follows.
 >
 > * **`values`**: A JSON object used to describe the food value.
 >   * The key should be `MEAT`, `MONSTER`, `FISH`, `EGG`, `FRUIT`, `VEGGIE`, `DAIRY`, `SWEETENER`, `FROZEN` and `INEDIBLE`.
->   * The value should be a float value, we recommend that the value should be a multiple of 0.25.
+>   * The value should be a float value, we recommend that the value should be a multiple of 0.25 and preferably not more than 4.
 
 Here are two examples in Crock Pot mod.
 
