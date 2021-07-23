@@ -7,9 +7,9 @@ Crock Pot use **datapack** to define Crock Pot Food Values. So, if you want to c
 First, you need to create folder `crock_pot_food_values` in your datapack. And then you can create JSON files to define Crock Pot Food Values.
 The syntax format is as follows.
 
-> **`type`**: The type of the Crock Pot Food Values, must be `item` or `tag`.
+> **`type`**: The type of the Crock Pot Food Values. It must be `item` or `tag`.
 >
-> **`item`**: This field is required if the type is `item`.  It should be the namespace id of the item.
+> **`item`**: This field is required if the type is `item`. It should be the namespace id of the item.
 >
 > **`tag`**: This field is required if the type is `tag`. It should be the namespace id of the tag.
 >
@@ -42,4 +42,4 @@ Note that food values have a **priority**, specifically the more '**detailed**' 
 
 ## Override Food Values for Item
 
-If you want to override food value that Crock Pot defined, just create your datapack with the namespace `crockpot` and override the specified JSON file.
+If you want to override the food value that Crock Pot has defined, just create your datapack with the namespace `crockpot` and override the specified JSON file.
