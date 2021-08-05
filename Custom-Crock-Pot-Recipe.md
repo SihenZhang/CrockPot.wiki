@@ -57,57 +57,40 @@ Here is an example in Crock Pot mod. This recipe requires **1 `asparagus`** or *
 ```json
 {
   "result": {
-    "id": "crockpot:veg_stinger",
+    "id": "crockpot:turkey_dinner",
     "Count": 1
   },
   "requirements": [
     {
+      "type": "must_contain_ingredient",
+      "ingredient": {
+        "item": "minecraft:chicken"
+      },
+      "quantity": 2
+    },
+    {
+      "type": "category_min_exclusive",
+      "category": "MEAT",
+      "min": 1.0
+    },
+    {
       "type": "combination_or",
       "first": {
-        "type": "must_contain_ingredient",
-        "ingredient": {
-          "tag": "forge:vegetables/asparagus"
-        },
-        "quantity": 1
+        "type": "category_min_exclusive",
+        "category": "VEGGIE",
+        "min": 0.0
       },
       "second": {
-        "type": "must_contain_ingredient",
-        "ingredient": {
-          "tag": "forge:vegetables/tomato"
-        },
-        "quantity": 1
+        "type": "category_min_exclusive",
+        "category": "FRUIT",
+        "min": 0.0
       }
-    },
-    {
-      "type": "category_min_exclusive",
-      "category": "VEGGIE",
-      "min": 2.0
-    },
-    {
-      "type": "category_min_exclusive",
-      "category": "FROZEN",
-      "min": 0.0
-    },
-    {
-      "type": "category_max",
-      "category": "MEAT",
-      "max": 0.0
-    },
-    {
-      "type": "category_max",
-      "category": "INEDIBLE",
-      "max": 0.0
-    },
-    {
-      "type": "category_max",
-      "category": "EGG",
-      "max": 0.0
     }
   ],
-  "cookTime": 200,
+  "cookTime": 800,
   "weight": 1,
-  "priority": 15,
-  "potLevel": 1
+  "priority": 10,
+  "potLevel": 0
 }
 ```
 
