@@ -52,7 +52,7 @@ The types above have a similar syntax format.
 > * **`first`**: A JSON object used to describe the first requirement.
 > * **`second`**: A JSON object used to describe the second requirement.
 
-Here is an example in Crock Pot mod. This recipe requires **1 `asparagus`** or **1 `tomato`**, and `veggie` values should be **greater than 2.0**, `frozen` values should be greater than **0.0**, **no `meat`**, **no `inedible`** and **no `egg`**.
+Here is an example in Crock Pot mod. This recipe requires **2 `Raw Chicken`**, and `meat` values should be **greater than 1.0**, `veggie` values or `fruit` values should be greater than **0.0**.
 
 ```json
 {
@@ -93,4 +93,3 @@ Here is an example in Crock Pot mod. This recipe requires **1 `asparagus`** or *
   "potLevel": 0
 }
 ```
-
