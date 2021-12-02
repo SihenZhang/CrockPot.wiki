@@ -1,6 +1,6 @@
 In 1.16.5-2.0.0 or higher version, Crock Pot Cooking Recipe uses **`IRecipe`** from vanilla Minecraft. So if you want to custom Crock Pot Cooking Recipe, you need to create a datapack first.
 
-## Add Crock Pot Cooking Recipe
+# Add Crock Pot Cooking Recipe
 
 First, you need to create folder `recipes` in your datapack. And then you can create JSON files to define Crock Pot Cooking Recipes. The syntax format is as follows.
 
@@ -105,7 +105,7 @@ Here is an example in Crock Pot mod. This recipe requires **2 `Raw Chicken`**, a
 }
 ```
 
-## Edit or Delete Crock Pot Cooking Recipe
+# Edit or Delete Crock Pot Cooking Recipe
 If you want to edit the Crock Pot Cooking Recipe in the mod, you should create a datapack called `crockpot` and create the same name JSON file in the same folder and define your own recipe. This file will overwrite the corresponding file in the mod.
 
 If you want to delete the Crock Pot Cooking Recipe in the mod, you also should create a datapack called `crockpot` and create the same name JSON file in the same folder, but you don't need to write anything.
