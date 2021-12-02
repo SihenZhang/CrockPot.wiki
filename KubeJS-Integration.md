@@ -1,8 +1,9 @@
 # Crock Pot Cooking Recipe
 ```javascript
-event.recipes.crockpot.crockPotCooking(output, priority, [weight], cookingtime, potlevel)
-event.recipes.crockpot.crockPotCooking(output, priority, [weight], cookingtime, potlevel).requirement(object)
-event.recipes.crockpot.crockPotCooking(output, priority, [weight], cookingtime, potlevel)
+event.recipes.crockpot.crockPotCooking(output, priority, cookingtime, potlevel)
+event.recipes.crockpot.crockPotCooking(output, priority, weight, cookingtime, potlevel)
+event.recipes.crockpot.crockPotCooking(output, priority, weight, cookingtime, potlevel).requirement(object)
+event.recipes.crockpot.crockPotCooking(output, priority, weight, cookingtime, potlevel)
     .requirementCategoryMax(string, float)
     .requirementCategoryMaxExclusive(string, float)
     .requirementCategoryMin(string, float)
