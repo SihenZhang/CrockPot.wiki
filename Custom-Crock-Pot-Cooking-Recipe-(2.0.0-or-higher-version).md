@@ -105,7 +105,5 @@ Here is an example in Crock Pot mod. This recipe requires **2 `Raw Chicken`**, a
 }
 ```
 
-# Edit or Delete Crock Pot Cooking Recipe
-If you want to edit the Crock Pot Cooking Recipe in the mod, you should create a datapack called `crockpot` and create the same name JSON file in the same folder and define your own recipe. This file will overwrite the corresponding file in the mod.
-
-If you want to delete the Crock Pot Cooking Recipe in the mod, you also should create a datapack called `crockpot` and create the same name JSON file in the same folder, but you don't need to write anything.
+# Override Food Values for Item
+If you want to override the Crock Pot Cooking Recipe in the mod, just create your datapack with the namespace `crockpot` and override the specified JSON file. If the JSON file is empty, it will delete the specific recipe.
