@@ -1,5 +1,3 @@
-# Custom Crock Pot Cooking Recipe (1.16.5-2.0.0 or higher version)
-
 In 1.16.5-2.0.0 or higher version, Crock Pot Cooking Recipe uses **`IRecipe`** from vanilla Minecraft. So if you want to custom Crock Pot Cooking Recipe, you need to create a datapack first.
 
 ## Add Crock Pot Cooking Recipe
