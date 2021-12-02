@@ -1,5 +1,3 @@
-# Custom Crock Pot Recipe
-
 Crock Pot use **datapack** to define Crock Pot Recipe. So, if you want to custom Crock Pot Recipe, you need to create a datapack first.
 
 ## Add Crock Pot Recipe
