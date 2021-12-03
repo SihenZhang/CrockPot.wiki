@@ -1,4 +1,4 @@
-# For Users
+# For User
 
 * [Dishes Info](https://github.com/SihenZhang/CrockPot/wiki/Dishes-Information)
 
