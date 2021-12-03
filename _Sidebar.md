@@ -8,6 +8,8 @@
 
 * [Custom Crock Pot Cooking Recipe](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Cooking-Recipe)
 * [KubeJS Integration](https://github.com/SihenZhang/CrockPot/wiki/KubeJS-Integration)
+  * Crock Pot Cooking Recipe
+  * Food Values
 
 ## 1.16.5-1.6.2 or lower version
 
