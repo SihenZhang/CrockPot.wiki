@@ -1,6 +1,6 @@
 # For User
 
-* [Dishes Info](https://github.com/SihenZhang/CrockPot/wiki/Dishes-Information)
+* [Dishes Information](https://github.com/SihenZhang/CrockPot/wiki/Dishes-Information)
 
 # For Modpacker
 
