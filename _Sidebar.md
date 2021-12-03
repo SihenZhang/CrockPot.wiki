@@ -11,5 +11,5 @@
 
 ## 1.16.5-1.6.2 or lower version
 
-* [Custom Crock Pot Cooking Recipe](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Recipe-(1.6.3-or-lower-version))
+* [Custom Crock Pot Cooking Recipe](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Recipe-(Previous-Verison))
 * [Custom Food Values for Items or Tags](https://github.com/SihenZhang/CrockPot/wiki/Custom-Crock-Pot-Food-Values-for-Item)
