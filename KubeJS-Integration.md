@@ -37,8 +37,8 @@ event.recipes.crockpot.crockPotCooking("minecraft:grass_block", 50, 1, 200, 0)
 
 # Food Values Definition
 ```javascript
-event.recipes.crockpot.foodValues(foodValues, isTag, ...id)
-event.recipes.crockpot.foodValues(foodValues, isTag, ...id).define(string)
+event.recipes.crockpot.foodValues(foodvalues, istag, ...id)
+event.recipes.crockpot.foodValues(foodvalues, istag, ...id).define(string)
 ```
 
 Here are some examples.
@@ -59,3 +59,26 @@ event.recipes.crockpot.foodValues({INEDIBLE: 1.0}, true, "forge:ores/iron").defi
 ![Gold Ore](https://user-images.githubusercontent.com/20498895/144442221-cbcca6d2-8a0d-43a2-8632-12099ba993e2.png)
 
 ![Diamond Ore](https://user-images.githubusercontent.com/20498895/144442211-2e36fcbc-48a4-4c22-85b5-4fd1e98784d9.png)
+
+# Explosion Crafting Recipe
+```javascript
+event.recipes.crockpot.explosionCrafting(output, input)
+event.recipes.crockpot.explosionCrafting(output, input, lossrate)
+event.recipes.crockpot.explosionCrafting(output, input, lossrate, onlyblock)
+event.recipes.crockpot.explosionCrafting(output, input).lossRate(int).onlyBlock()
+event.recipes.crockpot.explosionCrafting(output, input).lossRate(int).onlyBlock(boolean)
+```
+
+Here are some examples.
+
+```javascript
+event.recipes.crockpot.explosionCrafting("9x minecraft:diamond", "#forge:storage_blocks/diamond")
+event.recipes.crockpot.explosionCrafting("minecraft:diamond", "minecraft:dirt").lossRate(0.9).onlyBlock()
+```
+
+![Diamond Block to Diamond](https://user-images.githubusercontent.com/20498895/144563701-3d0c5995-84a6-4cdc-b912-a81847f2bee3.png)
+
+![Dirt to Diamond](https://user-images.githubusercontent.com/20498895/144563689-7b0279ac-ed0e-47e8-8696-c846fe6c489a.png)
+
+# Piglin Bartering Recipe
+
