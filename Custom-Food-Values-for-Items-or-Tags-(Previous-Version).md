@@ -42,4 +42,6 @@ Note that food values have a **priority**, specifically the more '**detailed**' 
 
 ## Override Food Values for Item
 
-If you want to override the food value that Crock Pot has defined, just create your datapack with the namespace `crockpot` and override the specified JSON file.
+~~If you want to override the food value that Crock Pot has defined, just create your datapack with the namespace `crockpot` and override the specified JSON file.~~
+
+In the previous version, you cannot redefine Food Values for the item or tag that has been defined.
