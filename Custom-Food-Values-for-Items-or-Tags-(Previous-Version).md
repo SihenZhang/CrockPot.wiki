@@ -1,11 +1,11 @@
-Crock Pot use **datapack** to define Crock Pot Food Values. So, if you want to custom Crock Pot Food Values, you need to create a datapack first.
+Crock Pot use **datapack** to define Food Values. So, if you want to custom Food Values for items or tags, you need to create a datapack first.
 
 ## Add Food Values for Item
 
 First, you need to create folder `crock_pot_food_values` in your datapack. And then you can create JSON files to define Crock Pot Food Values.
 The syntax format is as follows.
 
-> * **`type`**: A string value used to describe the type of the Crock Pot Food Values. It should be `item` or `tag`.
+> * **`type`**: A string value used to describe the type of the Food Values. It should be `item` or `tag`.
 >
 > * **`item`**: A string value used to describe the specified item of the Food Value definition. It should be the namespace id of the item. **It's required if the type is `item`.**
 >
