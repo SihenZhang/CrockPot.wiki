@@ -1,5 +1,3 @@
-# Custom Crock Pot Food Values for Item
-
 Crock Pot use **datapack** to define Crock Pot Food Values. So, if you want to custom Crock Pot Food Values, you need to create a datapack first.
 
 ## Add Food Values for Item
