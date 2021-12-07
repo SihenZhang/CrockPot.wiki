@@ -1,1 +1,1 @@
-[Link to CurseForge](https://www.curseforge.com/minecraft/mc-mods/crock-pot)
+[![Get Crock Pot Now!](https://cf.way2muchnoise.eu/title/crock-pot_Get_Now!.svg) ![Available Versions](https://cf.way2muchnoise.eu/versions/crock-pot.svg)](https://www.curseforge.com/minecraft/mc-mods/crock-pot)
