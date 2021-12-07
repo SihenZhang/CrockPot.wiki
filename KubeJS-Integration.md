@@ -82,3 +82,33 @@ event.recipes.crockpot.explosionCrafting("minecraft:diamond", "minecraft:dirt").
 
 # Piglin Bartering Recipe
 
+```javascript
+event.recipes.crockpot.piglinBartering(input)
+event.recipes.crockpot.piglinBartering(output, input)
+event.recipes.crockpot.piglinBartering([outputs], input)
+event.recipes.crockpot.piglinBartering(output, input)
+    .weightedOutput(object)
+    .weightedOutput(item)
+    .weightedOutput(item, weight)
+    .weightedOutput(item, count, weight)
+    .weightedOutput(item, min, max, weight)
+```
+
+Here are some examples.
+
+**Note: Outputs of Piglin Bartering Recipe doesn't support KubeJS's syntax for describing `ItemStack` with count (eg. `"9x minecraft:diamond"`).**
+
+```javascript
+event.recipes.crockpot.piglinBartering([
+    { item: "minecraft:iron_ingot", count: { min: 1, max: 2}, weight: 3 },
+    { item: "minecraft:gold_ingot", weight: 2 },
+    "minecraft:diamond"], "#forge:stone")
+    .weightedOutput("minecraft:coal", 1, 4, 4)
+    .weightedOutput("minecraft:cobblestone", 2, 4)
+    .weightedOutput({ item: "minecraft:lapis_lazuli", count: 2 })
+event.recipes.crockpot.piglinBartering("minecraft:sand").weightedOutput("minecraft:glass")
+```
+
+![Stone](https://user-images.githubusercontent.com/20498895/145020962-9b974c7e-6bb0-45df-a6cf-c05cf4f17dd4.png)
+
+![Sand](https://user-images.githubusercontent.com/20498895/145020967-3538624e-fa5a-4075-99a6-26c63c4f02fe.png)
