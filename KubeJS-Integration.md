@@ -37,8 +37,8 @@ event.recipes.crockpot.crockPotCooking("minecraft:grass_block", 50, 1, 200, 0)
 
 # Food Values Definition
 ```javascript
-event.recipes.crockpot.foodValues(foodvalues, istag, ...id)
-event.recipes.crockpot.foodValues(foodvalues, istag, ...id).define(string)
+event.recipes.crockpot.foodValues(foodvalues, istag, ...ids)
+event.recipes.crockpot.foodValues(foodvalues, istag, ...ids).define(string)
 ```
 
 Here are some examples.
@@ -47,14 +47,12 @@ Here are some examples.
 
 ```javascript
 event.recipes.crockpot.foodValues({VEGGIE: 0.5, INEDIBLE: 1.0}, false, "minecraft:dirt", "minecraft:mycelium")
-event.recipes.crockpot.foodValues({INEDIBLE: 1.0}, true, "forge:ores/iron").define("forge:ores/gold").define("#forge:ores/diamond")
+event.recipes.crockpot.foodValues({INEDIBLE: 1.0}, true).define("forge:ores/gold").define("#forge:ores/diamond")
 ```
 
 ![Dirt](https://user-images.githubusercontent.com/20498895/144442227-5fae4b77-a7f6-4515-b639-81d33ee43888.png)
 
 ![Mycelium](https://user-images.githubusercontent.com/20498895/144442217-fac49a1f-874f-4842-bef4-9e81efdb2549.png)
-
-![Iron Ore](https://user-images.githubusercontent.com/20498895/144442192-972a2853-0ae2-4081-bd59-b31d0935a03f.png)
 
 ![Gold Ore](https://user-images.githubusercontent.com/20498895/144442221-cbcca6d2-8a0d-43a2-8632-12099ba993e2.png)
 
@@ -65,8 +63,8 @@ event.recipes.crockpot.foodValues({INEDIBLE: 1.0}, true, "forge:ores/iron").defi
 event.recipes.crockpot.explosionCrafting(output, input)
 event.recipes.crockpot.explosionCrafting(output, input, lossrate)
 event.recipes.crockpot.explosionCrafting(output, input, lossrate, onlyblock)
-event.recipes.crockpot.explosionCrafting(output, input).lossRate(int).onlyBlock()
-event.recipes.crockpot.explosionCrafting(output, input).lossRate(int).onlyBlock(boolean)
+event.recipes.crockpot.explosionCrafting(output, input).lossRate(float).onlyBlock()
+event.recipes.crockpot.explosionCrafting(output, input).lossRate(float).onlyBlock(boolean)
 ```
 
 Here are some examples.
